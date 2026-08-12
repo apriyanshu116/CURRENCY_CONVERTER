@@ -30,7 +30,7 @@ function App() {
     <div
       className="w-full h-screen flex flex-wrap justify-center items-center bg-cover bg-no-repeat"
       style={{
-        backgroundImage: `url(https://images.pexels.com/photos/2246476/pexels-photo-2246476.jpeg)`
+        backgroundImage: `url(https://www.google.com/search?q=imaage+nature&oq=imaage+nature&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIJCAEQABgNGIAEMgkIAhAAGA0YgAQyCQgDEAAYDRiABDIJCAQQABgNGIAEMgkIBRAAGA0YgAQyCQgGEAAYDRiABDIJCAcQABgNGIAEMgkICBAAGA0YgAQyCQgJEAAYDRiABNIBCDQ3ODhqMGo3qAIIsAIB8QXE3BAJfaV6sg&sourceid=chrome&source=chrome.ob&ie=UTF-8#sv=CAMSZhowKg5aR2hraHdlT2lWV1BOTTIOWkdoa2h3ZU9pVldQTk06Dm5vZGZxemRpZi1lSXFNIAQqLgoaX0JsQjhhcG1zTG9URzQtRVBvN09CU0FfNDgSDlpHaGtod2VPaVZXUE5NGAAwARgHIPqSxIsLSggQARgBIAEoAQ)`
       }}
     >
 
